@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Categorized Photo Viewer</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="banner">Banner</div>
+
+  <!-- Radio controls for categories -->
+  <input id="cat1" type="radio" name="cat" checked>
+  <input id="cat2" type="radio" name="cat">
+  <input id="cat3" type="radio" name="cat">
+
+  <div class="wrapper">
+    <div class="sidebar">
+      <nav class="nav">
+        <label class="for-cat1" for="cat1">Category 1</label>
+        <label class="for-cat2" for="cat2">Category 2</label>
+        <label class="for-cat3" for="cat3">Category 3</label>
+        <a href="#about" title="About the author">About</a>
+      </nav>
+    </div>
+
+    <div class="content" id="right-panel">
+      <!-- Category 1 -->
+      <div class="grid" data-cat="c1" aria-label="Category 1 Thumbnails">
+        <a class="thumb" href="#img1"><img alt="C1-1" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='400'><rect width='100%25' height='100%25' fill='%235d833f'/><text x='50%25' y='50%25' font-size='40' fill='white' text-anchor='middle' dy='.3em'>C1-1</text></svg>"></a>
+        <a class="thumb" href="#img2"><img alt="C1-2" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='400'><rect width='100%25' height='100%25' fill='%235d833f'/><text x='50%25' y='50%25' font-size='40' fill='white' text-anchor='middle' dy='.3em'>C1-2</text></svg>"></a>
+        <a class="thumb" href="#img3"><img alt="C1-3" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='400'><rect width='100%25' height='100%25' fill='%235d833f'/><text x='50%25' y='50%25' font-size='40' fill='white' text-anchor='middle' dy='.3em'>C1-3</text></svg>"></a>
+        <a class="thumb" href="#img4"><img alt="C1-4" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='400'><rect width='100%25' height='100%25' fill='%235d833f'/><text x='50%25' y='50%25' font-size='40' fill='white' text-anchor='middle' dy='.3em'>C1-4</text></svg>"></a>
+        <a class="thumb" href="#img5"><img alt="C1-5" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='400'><rect width='100%25' height='100%25' fill='%235d833f'/><text x='50%25' y='50%25' font-size='40' fill='white' text-anchor='middle' dy='.3em'>C1-5</text></svg>"></a>
+        <a class="thumb" href="#img6"><img alt="C1-6" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='400'><rect width='100%25' height='100%25' fill='%235d833f'/><text x='50%25' y='50%25' font-size='40' fill='white' text-anchor='middle' dy='.3em'>C1-6</text></svg>"></a>
+        <a class="thumb" href="#img7"><img alt="C1-7" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='400'><rect width='100%25' height='100%25' fill='%235d833f'/><text x='50%25' y='50%25' font-size='40' fill='white' text-anchor='middle' dy='.3em'>C1-7</text></svg>"></a>
+        <a class="thumb" href="#img8"><img alt="C1-8" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='400'><rect width='100%25' height='100%25' fill='%235d833f'/><text x='50%25' y='50%25' font-size='40' fill='white' text-anchor='middle' dy='.3em'>C1-8</text></svg>"></a>
+      </div>
+
+      <!-- Category 2 -->
+      <div class="grid" data-cat="c2" aria-label="Category 2 Thumbnails">
+        <a class="thumb" href="#img9"><img alt="C2-1" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='400'><rect width='100%25' height='100%25' fill='%236f934c'/><text x='50%25' y='50%25' font-size='40' fill='white' text-anchor='middle' dy='.3em'>C2-1</text></svg>"></a>
+        <a class="thumb" href="#img10"><img alt="C2-2" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='400'><rect width='100%25' height='100%25' fill='%236f934c'/><text x='50%25' y='50%25' font-size='40' fill='white' text-anchor='middle' dy='.3em'>C2-2</text></svg>"></a>
+        <a class="thumb" href="#img11"><img alt="C2-3" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='400'><rect width='100%25' height='100%25' fill='%236f934c'/><text x='50%25' y='50%25' font-size='40' fill='white' text-anchor='middle' dy='.3em'>C2-3</text></svg>"></a>
+        <a class="thumb" href="#img12"><img alt="C2-4" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='400'><rect width='100%25' height='100%25' fill='%236f934c'/><text x='50%25' y='50%25' font-size='40' fill='white' text-anchor='middle' dy='.3em'>C2-4</text></svg>"></a>
+      </div>
+
+      <!-- Category 3 -->
+      <div class="grid" data-cat="c3" aria-label="Category 3 Thumbnails">
+        <a class="thumb" href="#img13"><img alt="C3-1" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='400'><rect width='100%25' height='100%25' fill='%237a9b52'/><text x='50%25' y='50%25' font-size='40' fill='white' text-anchor='middle' dy='.3em'>C3-1</text></svg>"></a>
+        <a class="thumb" href="#img14"><img alt="C3-2" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='400'><rect width='100%25' height='100%25' fill='%237a9b52'/><text x='50%25' y='50%25' font-size='40' fill='white' text-anchor='middle' dy='.3em'>C3-2</text></svg>"></a>
+        <a class="thumb" href="#img15"><img alt="C3-3" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='400'><rect width='100%25' height='100%25' fill='%237a9b52'/><text x='50%25' y='50%25' font-size='40' fill='white' text-anchor='middle' dy='.3em'>C3-3</text></svg>"></a>
+        <a class="thumb" href="#img16"><img alt="C3-4" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='400'><rect width='100%25' height='100%25' fill='%237a9b52'/><text x='50%25' y='50%25' font-size='40' fill='white' text-anchor='middle' dy='.3em'>C3-4</text></svg>"></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- LIGHTBOX POPUPS (full-size) -->
+  <div id="img1" class="lightbox"><a class="close" href="#">Close</a><img class="photo" alt="Full C1-1" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1400' height='900'><rect width='100%25' height='100%25' fill='%235d833f'/><text x='50%25' y='50%25' font-size='90' fill='white' text-anchor='middle' dy='.3em'>C1-1 Full</text></svg>"></div>
+  <div id="img2" class="lightbox"><a class="close" href="#">Close</a><img class="photo" alt="Full C1-2" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1400' height='900'><rect width='100%25' height='100%25' fill='%235d833f'/><text x='50%25' y='50%25' font-size='90' fill='white' text-anchor='middle' dy='.3em'>C1-2 Full</text></svg>"></div>
+  <div id="img3" class="lightbox"><a class="close" href="#">Close</a><img class="photo" alt="Full C1-3" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1400' height='900'><rect width='100%25' height='100%25' fill='%235d833f'/><text x='50%25' y='50%25' font-size='90' fill='white' text-anchor='middle' dy='.3em'>C1-3 Full</text></svg>"></div>
+  <div id="img4" class="lightbox"><a class="close" href="#">Close</a><img class="photo" alt="Full C1-4" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1400' height='900'><rect width='100%25' height='100%25' fill='%235d833f'/><text x='50%25' y='50%25' font-size='90' fill='white' text-anchor='middle' dy='.3em'>C1-4 Full</text></svg>"></div>
+  <div id="img5" class="lightbox"><a class="close" href="#">Close</a><img class="photo" alt="Full C1-5" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1400' height='900'><rect width='100%25' height='100%25' fill='%235d833f'/><text x='50%25' y='50%25' font-size='90' fill='white' text-anchor='middle' dy='.3em'>C1-5 Full</text></svg>"></div>
+  <div id="img6" class="lightbox"><a class="close" href="#">Close</a><img class="photo" alt="Full C1-6" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1400' height='900'><rect width='100%25' height='100%25' fill='%235d833f'/><text x='50%25' y='50%25' font-size='90' fill='white' text-anchor='middle' dy='.3em'>C1-6 Full</text></svg>"></div>
+  <div id="img7" class="lightbox"><a class="close" href="#">Close</a><img class="photo" alt="Full C1-7" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1400' height='900'><rect width='100%25' height='100%25' fill='%235d833f'/><text x='50%25' y='50%25' font-size='90' fill='white' text-anchor='middle' dy='.3em'>C1-7 Full</text></svg>"></div>
+  <div id="img8" class="lightbox"><a class="close" href="#">Close</a><img class="photo" alt="Full C1-8" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1400' height='900'><rect width='100%25' height='100%25' fill='%235d833f'/><text x='50%25' y='50%25' font-size='90' fill='white' text-anchor='middle' dy='.3em'>C1-8 Full</text></svg>"></div>
+
+  <div id="img9" class="lightbox"><a class="close" href="#"><img class="photo" alt="Full C2-1" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1400' height='900'><rect width='100%25' height='100%25' fill='%236f934c'/><text x='50%25' y='50%25' font-size='90' fill='white' text-anchor='middle' dy='.3em'>C2-1 Full</text></svg>"></a></div>
+  <div id="img10" class="lightbox"><a class="close" href="#">Close</a><img class="photo" alt="Full C2-2" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1400' height='900'><rect width='100%25' height='100%25' fill='%236f934c'/><text x='50%25' y='50%25' font-size='90' fill='white' text-anchor='middle' dy='.3em'>C2-2 Full</text></svg>"></div>
+  <div id="img11" class="lightbox"><a class="close" href="#">Close</a><img class="photo" alt="Full C2-3" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1400' height='900'><rect width='100%25' height='100%25' fill='%236f934c'/><text x='50%25' y='50%25' font-size='90' fill='white' text-anchor='middle' dy='.3em'>C2-3 Full</text></svg>"></div>
+  <div id="img12" class="lightbox"><a class="close" href="#">Close</a><img class="photo" alt="Full C2-4" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1400' height='900'><rect width='100%25' height='100%25' fill='%236f934c'/><text x='50%25' y='50%25' font-size='90' fill='white' text-anchor='middle' dy='.3em'>C2-4 Full</text></svg>"></div>
+
+  <div id="img13" class="lightbox"><a class="close" href="#">Close</a><img class="photo" alt="Full C3-1" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1400' height='900'><rect width='100%25' height='100%25' fill='%237a9b52'/><text x='50%25' y='50%25' font-size='90' fill='white' text-anchor='middle' dy='.3em'>C3-1 Full</text></svg>"></div>
+  <div id="img14" class="lightbox"><a class="close" href="#">Close</a><img class="photo" alt="Full C3-2" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1400' height='900'><rect width='100%25' height='100%25' fill='%237a9b52'/><text x='50%25' y='50%25' font-size='90' fill='white' text-anchor='middle' dy='.3em'>C3-2 Full</text></svg>"></div>
+  <div id="img15" class="lightbox"><a class="close" href="#">Close</a><img class="photo" alt="Full C3-3" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1400' height='900'><rect width='100%25' height='100%25' fill='%237a9b52'/><text x='50%25' y='50%25' font-size='90' fill='white' text-anchor='middle' dy='.3em'>C3-3 Full</text></svg>"></div>
+  <div id="img16" class="lightbox"><a class="close" href="#">Close</a><img class="photo" alt="Full C3-4" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1400' height='900'><rect width='100%25' height='100%25' fill='%237a9b52'/><text x='50%25' y='50%25' font-size='90' fill='white' text-anchor='middle' dy='.3em'>C3-4 Full</text></svg>"></div>
+
+  <!-- ABOUT modal (same single HTML file) -->
+  <div id="about" class="lightbox">
+    <a class="close" href="#">Close</a>
+    <div class="photo" style="display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;max-width:700px">
+      <h2 style="color:#111;margin:0 0 12px">About This Website</h2>
+      <p style="color:#333;margin:0 0 8px">Developed by <strong>YOUR NAME HERE</strong>.</p>
+      <p style="color:#333;margin:0">Replace with your real name as required.</p>
+    </div>
+  </div>
+
+  <div class="footer">Copyright</div>
+</body>
+</html>
